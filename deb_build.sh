@@ -113,8 +113,7 @@ build_sdcard()
 {
     echo ">>> Building SD card image..."
     cd $WORKDIR/qcom-deb-images
-    time make USE_CONTAINER=no disk-sdcard.img \
-        EXTRA_DEBOS_OPTS="-t snapshot:$SNAPSHOT"
+    time make USE_CONTAINER=no disk-sdcard.img
 }
 
 
