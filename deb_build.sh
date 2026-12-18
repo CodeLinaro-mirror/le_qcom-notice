@@ -85,6 +85,8 @@ clone_repo()
         rm -rf $WORKDIR/qcom-deb-images
         git clone --branch "$RELEASE_TAG" --single-branch https://github.com/qualcomm-linux/qcom-deb-images.git
         cd $WORKDIR/qcom-deb-images
+        git fetch origin d39b6e99b1bfa1a5ff029220e89dadc75171827a
+        git cherry-pick FETCH_HEAD
 }
 
 
