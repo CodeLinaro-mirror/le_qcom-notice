@@ -282,6 +282,8 @@ build_task() {
     stage_sdk "$MACHINE" "$DISTRO"
     [[ "$UPLOAD_SDK" == "1" ]] && upload_sdk $MACHINE $DISTRO
   fi
+
+  return 0
 }
 
 main() {
